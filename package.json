@@ -1,0 +1,24 @@
+{
+  "name": "workato-embedded-cx-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --dotenv .env.local",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "jsonwebtoken": "^9.0.2",
+    "nanoid": "^5.0.7",
+    "nuxt": "^3.12.4",
+    "vue": "latest"
+  },
+  "devDependencies": {
+    "@kgierke/nuxt-basic-auth": "^1.6.0",
+    "@types/bootstrap": "^5.2.10",
+    "@types/jsonwebtoken": "^9.0.6"
+  }
+}
